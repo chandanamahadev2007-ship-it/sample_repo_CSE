@@ -1,3 +1,3 @@
 # sample_repo_CSE
 First commit from remot
-first commit from local
+first commit from locals
